@@ -23,3 +23,12 @@ Population genetics
 Automated statistical summaries
 
 Unit testing using pytest
+
+
+## Python projects
+
+ Snake distribution analysis -- https://github.com/RG300-coder/Snake_distribution_analysis
+
+ Adder DNA alignment analysis --  https://github.com/RG300-coder/Adder_DNA_alignment_analysis
+
+ Adder population genetics analysis -- https://github.com/RG300-coder/Adder_population_genetics_analysis
